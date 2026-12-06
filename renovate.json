@@ -1,9 +1,22 @@
 {
-  "extends": ["config:recommended"],
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", "schedule:weekly"],
+  "timezone": "America/New_York",
+  "prConcurrentLimit": 2,
   "packageRules": [
     {
+      "description": "Bundle all minor/patch/pin/digest updates into one automerging PR",
       "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "groupName": "all non-major dependencies",
+      "groupSlug": "all-minor-patch",
       "automerge": true
+    },
+    {
+      "description": "Bundle all major updates into one PR for manual review",
+      "matchUpdateTypes": ["major"],
+      "groupName": "all major dependencies",
+      "groupSlug": "all-major",
+      "automerge": false
     }
   ]
 }
