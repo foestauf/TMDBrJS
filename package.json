@@ -12,7 +12,7 @@
   "engines": {
     "node": ">=22.12"
   },
-  "packageManager": "pnpm@11.29.0",
+  "packageManager": "pnpm@11.29.1",
   "type": "module",
   "types": "./dist/index.d.mts",
   "scripts": {
@@ -61,15 +61,15 @@
     "@types/jest": "30.0.0",
     "@types/node": "^24.0.0",
     "@types/node-fetch": "^2.6.11",
-    "@typescript-eslint/eslint-plugin": "8.73.0",
-    "@typescript-eslint/parser": "8.73.0",
+    "@typescript-eslint/eslint-plugin": "8.75.0",
+    "@typescript-eslint/parser": "8.75.0",
     "@vitest/coverage-v8": "^5.0.0",
     "commitizen": "^4.3.0",
     "conventional-changelog-conventionalcommits": "^10.0.0",
     "cz-conventional-changelog": "^3.3.0",
     "dotenv": "^17.0.0",
-    "eslint": "10.15.0",
-    "eslint-plugin-jest": "29.17.2",
+    "eslint": "10.17.0",
+    "eslint-plugin-jest": "29.17.5",
     "husky": "^9.0.0",
     "lint-staged": "^17.0.0",
     "node-fetch": "^3.0.0",
